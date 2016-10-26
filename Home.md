@@ -17,7 +17,7 @@ PRIMARY KEY (`key`)
 
 #room_name
 CREATE TABLE `room_{$key}`(
-`nickname` VARCHAR(128) NOT NULL,
-`message` VARCHAR(4096) NOT NULL
+`message` VARCHAR(4096) NOT NULL,
+`nick` VARCHAR(128) NOT NULL
 )ENGINE=InnoDB;
 ```
