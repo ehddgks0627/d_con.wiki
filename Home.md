@@ -1,5 +1,7 @@
+
+
 needs...
-flask, MySQL-python
+flask, MySQL-python, virtualenv
 
 Welcome to the d_con wiki!
 
