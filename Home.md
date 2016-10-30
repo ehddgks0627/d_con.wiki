@@ -1,10 +1,10 @@
 needs...
 flask, MySQL-python, virtualenv
 
-1. https://www.python.org/  파이썬 접속하여 다운받기 
+#### https://www.python.org/  파이썬 접속하여 다운받기 
 ![1.png](http://layer7.kr/zzang/1.png)
-2. cmd 창 켜기
-3. 명령어 입력
+#### cmd 창 켜기
+#### 명령어 입력
 ```
 pip3 install flask
 pip3 install MySQL-python
@@ -16,11 +16,11 @@ easy_install flask
 easy_install MySQL-python
 easy_install virtualenv
 ```
-4. d_con 다운로드
+#### d_con 다운로드
 ![2.png](http://layer7.kr/zzang/2.png)
 
-5. cmd 로 (다운받는경로)/d_con/flask_server 폴더 이동
-6. 서버 및 채팅 서버 실행(cmd창 두개로)
+#### cmd 로 (다운받는경로)/d_con/flask_server 폴더 이동
+#### 서버 및 채팅 서버 실행(cmd창 두개로)
 ```
 python server.py
 python chat.py
