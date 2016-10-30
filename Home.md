@@ -3,6 +3,35 @@
 needs...
 flask, MySQL-python, virtualenv
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+개발자용
+
 Welcome to the d_con wiki!
 
 ```SQL
