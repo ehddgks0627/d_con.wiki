@@ -1,12 +1,22 @@
-
-
 needs...
 flask, MySQL-python, virtualenv
 
-
-
-
-
+1. https://www.python.org/  파이썬 접속하여 다운받기 
+![1.png](http://layer7.kr/zzang/1.png)
+2. cmd 창 켜기
+3. 명령어 입력
+```
+pip3 install flask
+pip3 install MySQL-python
+pip3 install virtualenv
+```
+==> 안되는거 있으면
+```
+easy_install flask
+easy_install MySQL-python
+easy_install virtualenv
+```
+4. 
 
 
 
@@ -31,8 +41,6 @@ flask, MySQL-python, virtualenv
 
 
 ###개발자용
-
-Welcome to the d_con wiki!
 
 ```SQL
 CREATE DATABASE `d_con`;
