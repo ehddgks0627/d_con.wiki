@@ -16,9 +16,15 @@ easy_install flask
 easy_install MySQL-python
 easy_install virtualenv
 ```
-4. 
+4. d_con 다운로드
+![2.png](http://layer7.kr/zzang/2.png)
 
-
+5. cmd 로 (다운받는경로)/d_con/flask_server 폴더 이동
+6. 서버 및 채팅 서버 실행(cmd창 두개로)
+```
+python server.py
+python chat.py
+```
 
 
 
