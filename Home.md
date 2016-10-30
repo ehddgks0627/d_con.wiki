@@ -7,14 +7,18 @@ flask, MySQL-python, virtualenv
 #### 명령어 입력
 ```
 pip3 install flask
-pip3 install MySQL-python
+pip3 install pymysql
 pip3 install virtualenv
+pip3 install httplib2
+pip install flask-socketio
 ```
 ==> 안되는거 있으면
 ```
 easy_install flask
-easy_install MySQL-python
+easy_install pymyqsl
 easy_install virtualenv
+easy_install httplib2
+easy_install install flask-socketio
 ```
 #### d_con 다운로드
 ![2.png](http://layer7.kr/zzang/2.png)
